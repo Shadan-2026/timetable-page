@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Timetable</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Weekly Class Timetable</h1>
+        <p>Click any cell to edit a subject or room. Changes save automatically.</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="reset-btn" class="btn secondary">Reset Default</button>
+        <button type="button" onclick="window.print()" class="btn">Print Schedule</button>
+      </div>
+    </header>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>09:00 – 10:00</th>
+            <th>10:00 – 11:00</th>
+            <th>11:15 – 12:15</th>
+            <th>01:30 – 02:30</th>
+            <th>02:30 – 03:30</th>
+          </tr>
+        </thead>
+        <tbody id="timetable-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
